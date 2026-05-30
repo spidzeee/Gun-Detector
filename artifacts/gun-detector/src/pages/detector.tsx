@@ -218,8 +218,8 @@ export default function Detector() {
         <div className="flex items-center gap-3">
           <Crosshair className="w-6 h-6 text-primary" />
           <div>
-            <h1 className="text-xl font-bold tracking-widest text-primary leading-none">OVERWATCH</h1>
-            <p className="text-[10px] text-muted-foreground uppercase tracking-widest mt-1">Real-time Threat Detection</p>
+            <h1 className="text-xl font-bold tracking-widest text-primary leading-none">Gun Detection System Using Deep Learning</h1>
+            <p className="text-[10px] text-muted-foreground uppercase tracking-widest mt-1">Real-time Gun Detection</p>
           </div>
         </div>
         
